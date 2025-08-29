@@ -1,0 +1,5 @@
+### GET Request to validate Token
+### Before API GATE WAY check :4005/validate -> 4004/auth/validate is from API GATE WAY
+
+GET http://localhost:4004/auth/validate
+Authorization: Bearer {{token}}

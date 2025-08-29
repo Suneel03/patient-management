@@ -1,0 +1,12 @@
+### Login Request to retrive a token
+### Before API GATE WAY check :4005/login -> 4004/auth/login is from API GATE WAY and add binding prots
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+> {% client.global.set("token",response.body.token) %}
+
+###
